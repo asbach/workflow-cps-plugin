@@ -30,11 +30,11 @@
     "less": "^3.12.2",
     "less-loader": "^7.0.2",
     "mini-css-extract-plugin": "^1.2.1",
-    "postcss": "^8.2.13",
+    "postcss": "^8.4.31",
     "postcss-less": "^4.0.0",
     "postcss-loader": "^4.0.4",
     "style-loader": "^2.0.0",
-    "webpack": "5.74.0",
+    "webpack": "5.104.1",
     "webpack-cli": "^4.10.0",
     "webpack-fix-style-only-entries": "^0.6.1"
   },
